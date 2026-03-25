@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+analysis_history.json
+.vscode/
+.DS_Store
